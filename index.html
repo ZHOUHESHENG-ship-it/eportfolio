@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A207541_ZHOUHESHENG_DrNorizal_Project2 | e-Portfolio</title>
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-light: #ccfbf1;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+    }
+    header h1 { font-size: 1.8rem; margin-bottom: 0.4rem; }
+    header p { opacity: 0.9; font-size: 1rem; }
+    nav {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem 1.5rem;
+      padding: 0.85rem 1rem;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--primary); }
+    main {
+      max-width: 980px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    h2 {
+      color: var(--primary);
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--primary-light);
+      font-size: 1.35rem;
+    }
+    h3 { margin: 1rem 0 0.5rem; font-size: 1.1rem; }
+    .profile-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .info-box {
+      background: var(--bg);
+      padding: 0.9rem 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .info-box strong { display: block; color: var(--muted); font-size: 0.85rem; }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.1rem;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .tag {
+      display: inline-block;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      width: fit-content;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-top: 0.35rem;
+      width: fit-content;
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--primary);
+      border: 1px solid var(--primary);
+    }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    .skill-pill {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    ul { padding-left: 1.25rem; margin-top: 0.5rem; }
+    li { margin-bottom: 0.4rem; }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>A207541_ZHOUHESHENG_DrNorizal_Project2</h1>
+    <p>TTTM2213 Mobile Programming • SDG 3: Good Health and Well-being</p>
+  </header>
+
+  <nav>
+    <a href="#profile">Profile</a>
+    <a href="#labs">Labs 1–5</a>
+    <a href="#projects">Projects 1 & 2</a>
+    <a href="#reflection">Reflection</a>
+    <a href="#skills">Skills</a>
+    <a href="#resources">Resources</a>
+    <a href="#links">All Links</a>
+  </nav>
+
+  <main>
+
+    <!-- 1. Student Profile -->
+    <section id="profile">
+      <h2>1. Student Profile</h2>
+      <p>Hello! I am a student passionate about building practical Android applications with Jetpack Compose and Kotlin. My goal in TM2213 is to design user-friendly, data-persistent, and hardware-aware mobile solutions that support daily health habits.</p>
+      <div class="profile-grid">
+        <div class="info-box"><strong>Name</strong>ZHOU HESHENG</div>
+        <div class="info-box"><strong>Matric No.</strong>A207541</div>
+        <div class="info-box"><strong>Course</strong>TM2213 Mobile Programming</div>
+        <div class="info-box"><strong>Instructor</strong>Dr. Norizal</div>
+      </div>
+      <div class="info-box" style="margin-top: 1rem;">
+        <strong>Chosen SDG & Statement</strong>
+        <strong>SDG 3 (Good Health and Well-being):</strong> Empowering individuals to build sustainable daily hydration, activity, and wellness routines through smart mobile tracking, offline-first storage, and live health insights.
+      </div>
+    </section>
+
+    <!-- 2. Lab Submissions -->
+    <section id="labs">
+      <h2>2. Lab Submissions (Labs 1–5)</h2>
+      <div class="card-grid">
+        <div class="card">
+          <span class="tag">Lab 1 — UI</span>
+          <h3>Basic Compose UI</h3>
+          <p>Built foundational screen layouts using Jetpack Compose Column, Row, Text, and Modifier styling.</p>
+          <p><em>Reflection:</em> Learned declarative UI fundamentals and how previews speed up layout design.</p>
+          <a class="btn" href="REPLACE_WITH_LAB1_YOUTUBE_LINK" target="_blank">YouTube Video (Unlisted)</a>
+        </div>
+        <div class="card">
+          <span class="tag">Lab 2 — Interaction</span>
+          <h3>State & User Input</h3>
+          <p>Implemented interactive buttons, TextField inputs, and Compose state updates for dynamic UI feedback.</p>
+          <p><em>Reflection:</em> Understood how <code>remember</code> and <code>mutableStateOf</code> trigger automatic recomposition.</p>
+          <a class="btn" href="REPLACE_WITH_LAB2_YOUTUBE_LINK" target="_blank">YouTube Video (Unlisted)</a>
+        </div>
+        <div class="card">
+          <span class="tag">Lab 3 — Material Design</span>
+          <h3>Material 3 Styling</h3>
+          <p>Applied Material 3 themes, Cards, typography, and structured color schemes for a clean health-app look.</p>
+          <p><em>Reflection:</em> Learned to keep visual hierarchy consistent and improve readability across screen sizes.</p>
+          <a class="btn" href="REPLACE_WITH_LAB3_YOUTUBE_LINK" target="_blank">YouTube Video (Unlisted)</a>
+        </div>
+        <div class="card">
+          <span class="tag">Lab 4 — Navigation</span>
+          <h3>Multi-Screen Navigation & ViewModel</h3>
+          <p>Connected multiple screens using Navigation Compose and shared UI state through a ViewModel.</p>
+          <p><em>Reflection:</em> Gained confidence separating UI screens from state logic using MVVM patterns.</p>
+          <a class="btn" href="REPLACE_WITH_LAB4_YOUTUBE_LINK" target="_blank">YouTube Video (Unlisted)</a>
+        </div>
+        <div class="card">
+          <span class="tag">Lab 5 — Room Database</span>
+          <h3>Local Data Persistence</h3>
+          <p>Integrated Room Database (<code>HealthEntity</code>, <code>HealthDao</code>, <code>AppDatabase</code>) so records persist offline.</p>
+          <p><em>Reflection:</em> Learned to use coroutines (<code>suspend</code>) for safe background database operations and verify data in Database Inspector.</p>
+          <a class="btn" href="REPLACE_WITH_LAB5_YOUTUBE_LINK" target="_blank">YouTube Video (Unlisted)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Project Submissions -->
+    <section id="projects">
+      <h2>3. Project Submissions</h2>
+      <div class="card-grid">
+        <div class="card">
+          <span class="tag">Project 1</span>
+          <h3>SDG 3 Health Tracker (5 Screens)</h3>
+          <p><strong>Problem Statement:</strong> Many students forget to stay hydrated and track daily activity during busy schedules. Project 1 introduced a 5-screen Compose app using ViewModel state to log and view daily health metrics.</p>
+          <p><strong>Lessons Learned:</strong> Structuring navigation routes cleanly and managing shared UI state across screens without duplicating data.</p>
+          <div>
+            <a class="btn" href="REPLACE_WITH_PROJECT1_YOUTUBE_LINK" target="_blank">YouTube VSR</a>
+            <a class="btn btn-outline" href="REPLACE_WITH_PROJECT1_GITHUB_OR_DRIVE_LINK" target="_blank">Source Code</a>
+          </div>
+        </div>
+        <div class="card">
+          <span class="tag">Project 2</span>
+          <h3>SDG 3 Smart Health App (7+ Screens)</h3>
+          <p><strong>Problem Statement:</strong> Upgraded Project 1 into a fully connected, persistent, and hardware-aware app featuring Room (local storage), Firebase Firestore (cloud community sync), Retrofit REST API (live wellness data), and a hardware sensor.</p>
+          <p><strong>Lessons Learned:</strong> Integrating asynchronous API calls, cloud databases, and device sensor lifecycles while keeping the UI responsive.</p>
+          <div>
+            <a class="btn" href="REPLACE_WITH_PROJECT2_YOUTUBE_LINK" target="_blank">YouTube VSR</a>
+            <a class="btn btn-outline" href="https://github.com/ZHOUHESHENG-ship-it/A207541_ZHOUHESHENG_DrNorizal_Project2" target="_blank">GitHub Repo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Reflection -->
+    <section id="reflection">
+      <h2>4. Reflection & Learning Journey</h2>
+      <p>Moving from Lab 1 to Project 2 transformed how I approach mobile development. At the beginning, building a single static Compose screen felt challenging. By Lab 4 and Project 1, I could organize multi-screen flows with ViewModel and StateFlow.</p>
+      <p style="margin-top: 0.75rem;">In Lab 5 and Project 2, the biggest challenge was connecting multiple data sources—local SQLite via Room, remote cloud syncing via Firebase Firestore, live HTTP requests via Retrofit, and real-time hardware sensor events. Debugging Gradle dependencies and handling asynchronous coroutines taught me how production Android apps stay responsive and reliable.</p>
+    </section>
+
+    <!-- 5. Skills & Tech Stack -->
+    <section id="skills">
+      <h2>5. Skills & Tech Stack</h2>
+      <div class="skills">
+        <span class="skill-pill">Kotlin</span>
+        <span class="skill-pill">Jetpack Compose</span>
+        <span class="skill-pill">Material Design 3</span>
+        <span class="skill-pill">Navigation Compose</span>
+        <span class="skill-pill">MVVM & ViewModel</span>
+        <span class="skill-pill">Room Database (SQLite)</span>
+        <span class="skill-pill">Firebase Firestore</span>
+        <span class="skill-pill">Retrofit & REST API</span>
+        <span class="skill-pill">Android Hardware Sensors</span>
+        <span class="skill-pill">Git & GitHub Pages</span>
+      </div>
+    </section>
+
+    <!-- 6. Resources & References -->
+    <section id="resources">
+      <h2>6. Resources & References</h2>
+      <ul>
+        <li>Android Developers Documentation — Jetpack Compose, Room, Navigation, and Sensors</li>
+        <li>Retrofit & Gson Converter Documentation</li>
+        <li>Firebase Firestore Android Setup Guide</li>
+        <li>AI Assistance Acknowledgement: Used AI tools to troubleshoot Gradle configurations, draft HTML structure for this e-Portfolio, and refine code explanations.</li>
+      </ul>
+    </section>
+
+    <!-- 7. Lab & Project Links -->
+    <section id="links">
+      <h2>7. Quick Repository & Folder Links</h2>
+      <ul>
+        <li><strong>GitHub Profile:</strong> <a href="https://github.com/ZHOUHESHENG-ship-it" target="_blank">https://github.com/ZHOUHESHENG-ship-it</a></li>
+        <li><strong>Project 2 GitHub Repository:</strong> <a href="https://github.com/ZHOUHESHENG-ship-it/A207541_ZHOUHESHENG_DrNorizal_Project2" target="_blank">A207541_ZHOUHESHENG_DrNorizal_Project2</a></li>
+        <li><strong>Live e-Portfolio URL:</strong> <a href="https://zhouhesheng-ship-it.github.io/eportfolio/" target="_blank">https://zhouhesheng-ship-it.github.io/eportfolio/</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 ZHOU HESHENG (A207541) — TM2213 Mobile Programming e-Portfolio</p>
+  </footer>
+
+</body>
+</html>
